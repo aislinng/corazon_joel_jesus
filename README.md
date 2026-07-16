@@ -36,4 +36,3 @@ npm run preview # sirve /dist localmente para revisar el build final
 | Acentos manuscritos | Playlist Script    | Alex Brush |
 
 
----
